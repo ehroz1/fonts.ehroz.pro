@@ -55,7 +55,7 @@ Supabase, общий проект с Atlas (`uqfsxipvbccporjtsfoi`). Табли�
 
 Вход только через Google. Адрес возврата должен быть в Supabase: Authentication → URL Configuration → Redirect URLs → `https://fonts.ehroz.pro/**`.
 
-Чтобы Google показывал `fonts.ehroz.pro`, а не адрес Supabase, вход идёт через `login.html` (переключатель `OWN` в `db.js`). Включать только когда `https://fonts.ehroz.pro/login.html` добавлен в Google Cloud, проект Atlas → Clients → Web client 1 → Authorized redirect URIs. Иначе вход сломается.
+Чтобы Google показывал `ehroz.pro`, а не адрес Supabase, вход идёт через `login.html` (переключатель `OWN` в `db.js`). Сейчас включён. Нужен адрес `https://fonts.ehroz.pro/login.html` в Google Cloud, проект Atlas → Clients → Web client 1 → Authorized redirect URIs. Если его убрать, вход сломается, тогда `OWN = false`.
 
 Заявка гостя хранится в `localStorage` (`fonts:draft`, час) и уходит сама после входа.
 

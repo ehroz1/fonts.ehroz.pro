@@ -2,7 +2,7 @@
 (() => {
   const URL_ = 'https://uqfsxipvbccporjtsfoi.supabase.co', KEY = 'sb_publishable_RWIWeSUBKWz4dGs35_b96w_pAT-HjV9';
   /* Вход через адрес самого сайта, чтобы Google показывал fonts.ehroz.pro. Работает, когда SITE/login.html добавлен в Google Cloud → Clients → Authorized redirect URIs. */
-  const SITE = 'https://fonts.ehroz.pro', OWN = false, CLIENT = '969080874113-bigq8ia9m20e9qs0p5jrqou71nou0e5j.apps.googleusercontent.com';
+  const SITE = 'https://fonts.ehroz.pro', OWN = true, CLIENT = '969080874113-bigq8ia9m20e9qs0p5jrqou71nou0e5j.apps.googleusercontent.com';
   const here = document.currentScript.src.replace(/db\.js.*$/, '');
   let client;
   const load = () => (client ??= new Promise((ok, no) => { const s = document.createElement('script'); s.src = here + 'supabase.js'; s.onload = () => ok(window.supabase.createClient(URL_, KEY, { auth: { flowType: 'pkce', persistSession: true, detectSessionInUrl: true } })); s.onerror = () => { client = null; no(new Error('load')); }; document.head.append(s); }));
