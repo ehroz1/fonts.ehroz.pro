@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Предложить шрифт: fonts.ehroz.pro</title>
 <meta name="description" content="Пришлите ссылку на шрифт, мы проверим лицензию и добавим его в каталог.">
-<meta property="og:title" content="Предложить шрифт: fonts.ehroz.pro"><meta property="og:description" content="Пришлите ссылку на шрифт, мы проверим лицензию и добавим его в каталог."><meta property="og:type" content="website"><meta property="og:image" content="https://ehroz1.github.io/fonts.ehroz.pro/img/og.jpg">
+<meta property="og:title" content="Предложить шрифт: fonts.ehroz.pro"><meta property="og:description" content="Пришлите ссылку на шрифт, мы проверим лицензию и добавим его в каталог."><meta property="og:type" content="website"><meta property="og:image" content="https://fonts.ehroz.pro/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/medeo-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -62,6 +62,9 @@ input[type=checkbox]{accent-color:#000;width:18px;height:18px;margin:0;flex:none
 @media (prefers-reduced-motion:no-preference){.wgt,.lg span{--wamp:0;font-weight:calc(var(--w) + var(--wamp)*(var(--a) + (var(--b) - var(--a))*var(--wosc) - var(--w)))!important;transition:--wamp .5s ease-out;animation:wosc 1.2s ease-in-out calc((var(--w) - var(--a))/(var(--b) - var(--a))*-1.2s) infinite alternate paused}
 .lg span{--w:var(--lw,500);--a:var(--lw,500);--b:900}
 .lg:is(:hover,:focus-visible) span{--wamp:1;animation-play-state:running}}
+
+.mut{margin:12px 0 0;font-size:15px;color:#4F565B;max-width:30em}.lnk{border:0;background:none;padding:0;font:inherit;text-decoration:underline;color:#000}.lnk:hover{color:#E3170A}button[disabled]{opacity:.55;cursor:default}
+.my{list-style:none;margin:0;padding:0;border-top:1px solid #000}.my li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:16px 0;border-bottom:1px solid #C9CED2}.my a{font-size:20px;text-decoration:none;overflow-wrap:anywhere}.my time{color:#4F565B;font-size:15px;margin-left:auto}.my p{flex-basis:100%;margin:4px 0 0;max-width:42em;overflow-wrap:anywhere}.tag{padding:3px 10px;border-radius:4px;font-size:15px}
 select,textarea{font:inherit}html{-webkit-text-size-adjust:100%}body{margin:0}
 @media (min-height:901px){.rl{max-height:none}}
 </style>
@@ -94,22 +97,47 @@ select,textarea{font:inherit}html{-webkit-text-size-adjust:100%}body{margin:0}
 <div class="pair"><label style="display: block; min-width: 0; font-size: 15px">Лицензия<select value="{{ lic }}" onChange="{{ setLic }}" style="width: 100%; margin-top: 6px; box-sizing: border-box; min-height: 52px; border: 1px solid #8A9196; border-radius: 4px; background: #fff; color: #000; font-size: 17px; font-weight: 400; padding: 0 14px"><option>Не знаю</option><option>Бесплатный для любых проектов</option><option>Бесплатный для личных проектов</option><option>Платный</option></select></label>
 </div>
 <label style="min-height: 44px; display: inline-flex; align-items: center; gap: 10px; cursor: pointer"><input type="checkbox" checked="{{ cyr }}" onChange="{{ setCyr }}">В шрифте есть кириллица</label>
-<label style="display: block; font-size: 15px">Чем он хорош<textarea rows="4" onInput="{{ setNote }}" placeholder="Необязательно" style="width: 100%; margin-top: 6px; box-sizing: border-box; min-height: 52px; border: 1px solid #8A9196; border-radius: 4px; background: #fff; color: #000; font-size: 17px; font-weight: 400; padding: 0 14px; padding: 13px 14px; resize: vertical; line-height: 1.4"></textarea></label>
-<div><button type="submit" class="solid" style="min-height: 56px; padding: 0 28px; border: 0; border-radius: 4px; background: #000; color: #fff; font-size: 18px">Открыть заявку на GitHub</button><p style="margin: 12px 0 0; font-size: 15px; color: #4F565B; max-width: 30em">Заявка публичная, нужен аккаунт GitHub. Останется нажать там «Create».</p></div>
+<label style="display: block; font-size: 15px">Чем он хорош<textarea value="{{ note }}" maxlength="2000" rows="4" onInput="{{ setNote }}" placeholder="Необязательно" style="width: 100%; margin-top: 6px; box-sizing: border-box; min-height: 52px; border: 1px solid #8A9196; border-radius: 4px; background: #fff; color: #000; font-size: 17px; font-weight: 400; padding: 0 14px; padding: 13px 14px; resize: vertical; line-height: 1.4"></textarea></label>
+<div><button type="submit" disabled="{{ busy }}" class="solid" style="min-height: 56px; padding: 0 28px; border: 0; border-radius: 4px; background: #000; color: #fff; font-size: 18px">{{ btn }}</button><sc-if value="{{ guest }}"><p class="mut">Google нужен только для входа: мы увидим имя и почту. Всё, что вы написали, сохранится.</p></sc-if><sc-if value="{{ user }}"><p class="mut">Вы вошли как {{ mail }}. <button type="button" class="lnk" onClick="{{ out }}">Выйти</button><sc-if value="{{ adm }}"> <a href="admin/">Открыть админку</a></sc-if></p></sc-if><sc-if value="{{ fail }}"><p role="alert" style="margin: 12px 0 0; color: #B3261E; max-width: 30em">{{ fail }}</p></sc-if></div>
 </form>
 <div><h2 style="margin: 0 0 6px; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 500">Что будет дальше</h2>
-<ol style="margin: 0; padding: 0; list-style: none"><li class="st">Проверим лицензию и автора</li><li class="st">Посмотрим контуры, кернинг и кириллицу</li><li class="st">Ответим там же, берём шрифт или нет</li></ol></div>
+<ol style="margin: 0; padding: 0; list-style: none"><li class="st">Проверим лицензию и автора</li><li class="st">Посмотрим контуры, кернинг и кириллицу</li><li class="st">Ответим на этой странице, берём шрифт или нет</li></ol></div>
 </div></sc-if>
-<sc-if value="{{ done }}" hint-placeholder-val="{{ false }}"><div role="status" style="background: #A9E5BB; padding: clamp(28px, 3.4cqw, 56px)"><h2 style="margin: 0; font-size: clamp(28px, 3.4cqw, 56px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 400">Почти готово</h2><p style="margin: 14px 0 24px; max-width: 32em">Заявка открылась в новой вкладке, отправьте её там. Не открылась? <a href="{{ issue }}" target="_blank" rel="noopener">Откройте здесь</a>.</p><button type="button" onClick="{{ again }}" class="solid" style="min-height: 52px; padding: 0 24px; border: 0; border-radius: 4px; background: #000; color: #fff">Предложить ещё один</button></div></sc-if>
-</main>
+<sc-if value="{{ done }}" hint-placeholder-val="{{ false }}"><div role="status" style="background: #A9E5BB; padding: clamp(28px, 3.4cqw, 56px)"><h2 style="margin: 0; font-size: clamp(28px, 3.4cqw, 56px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 400">Заявка у нас</h2><p style="margin: 14px 0 24px; max-width: 32em">Ответ появится на этой странице, в списке ваших заявок.</p><button type="button" onClick="{{ again }}" class="solid" style="min-height: 52px; padding: 0 24px; border: 0; border-radius: 4px; background: #000; color: #fff">Предложить ещё один</button></div></sc-if>
+<sc-if value="{{ has }}"><section style="margin-top: clamp(40px, 4.4cqw, 76px)"><h2 style="margin: 0 0 14px; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 500">Ваши заявки</h2><ul class="my"><sc-for list="{{ my }}" as="m"><li><a href="{{ m.url }}" target="_blank" rel="noopener noreferrer">{{ m.name }}</a><span class="tag" style="background: {{ m.bg }}; color: {{ m.ink }}">{{ m.st }}</span><time>{{ m.at }}</time><sc-if value="{{ m.reply }}"><p>{{ m.reply }}</p></sc-if></li></sc-for></ul></section></sc-if></main>
 <footer style="border-top: 1px solid #000; padding: 24px clamp(18px, 2.2cqw, 40px) 32px; display: flex; flex-wrap: wrap; gap: 8px 40px; font-size: 16px"><span style="font-weight: 600; margin-right: auto">fonts.ehroz.pro</span><a href="search.html" style="color: #000; text-decoration: none">Все шрифты</a><a href="posters.html" style="color: #000; text-decoration: none">Постеры</a><a href="voice.html" style="color: #000; text-decoration: none">Шрифт из голоса</a></footer>
 </div>
 </div>
 </div></template>
 <script src="app.js"></script>
+<script src="db.js"></script>
 <script>
 class Component extends DCLogic {
-constructor(p) { super(p); this.state = { mine: true, name: '', author: '', link: '', lic: 'Не знаю', who: '', cyr: true, note: '', err: false, done: false }; }
+constructor(p) { super(p); this.state = { mine: true, name: '', author: '', link: '', lic: 'Не знаю', who: '', cyr: true, note: '', err: false, done: false, user: null, adm: false, my: [], busy: false, fail: '' }; }
+async ready() {
+const d = this.draft(); if (d) this.setState(d.f);
+const bad = DB.failed();
+if (!DB.known() && !bad) return;
+try { const user = await DB.me(); DB.clean(); if (bad) this.setState({ fail: 'Вход не завершён. Заявка сохранена, попробуйте ещё раз.' }); if (!user) return; this.setState({ user }); if (d && d.send) await this.submit(); else await this.mine(); DB.admin().then((adm) => this.setState({ adm })).catch(() => {}); }
+catch (e) { this.setState({ fail: 'Нет связи с сервером. Обновите страницу.' }); }
+}
+draft(v) { try { if (v === undefined) { const d = JSON.parse(localStorage.getItem('fonts:draft')); return d && Date.now() - d.t < 36e5 ? d : null; } if (v) localStorage.setItem('fonts:draft', JSON.stringify({ ...v, t: Date.now() })); else localStorage.removeItem('fonts:draft'); } catch (e) {} return null; }
+async mine() { const my = await DB.run((c) => c.from('fonts_submissions').select('name,url,status,reply,created_at').eq('user_id', this.state.user.id).order('created_at', { ascending: false }).limit(50)); this.setState({ my }); }
+async submit() {
+const s = this.state; if (s.busy) return;
+const f = { mine: s.mine, name: s.name, author: s.author, link: s.link, lic: s.lic, cyr: s.cyr, note: s.note };
+this.setState({ busy: true, fail: '' });
+try {
+if (!s.user) { this.draft({ f, send: true }); await DB.login(); return; }
+this.draft({ f, send: false });
+const l = s.link.trim();
+await DB.run((c) => c.from('fonts_submissions').insert({ own: s.mine, name: s.name.trim().slice(0, 120), author: s.author.trim().slice(0, 160), url: /^https?:/i.test(l) ? l : 'https://' + l, license: s.lic, cyr: s.cyr, note: s.note.trim().slice(0, 2000) }));
+this.draft(null); this.setState({ done: true, busy: false }); await this.mine().catch(() => {});
+} catch (e) {
+const m = String(e && e.message);
+this.setState({ busy: false, fail: /too many/.test(m) ? 'Больше пяти заявок в час не принимаем. Попробуйте позже, текст сохранён.' : /google/.test(m) ? 'Заявки принимаем только через Google. Выйдите и войдите снова.' : 'Не отправилось. Проверьте интернет и попробуйте ещё раз, текст сохранён.' });
+}
+}
 renderVals() {
 const st = this.state, set = (k) => (e) => this.setState({ [k]: e.target.value });
 const url = /^(https?:[/][/])?[^ /]+[.][^ ]+$/i.test(st.link.trim());
@@ -119,7 +147,11 @@ whose: [[true, 'Мой'], [false, 'Чужой, нашёл и советую']].m
 name: st.name, author: st.author, link: st.link, lic: st.lic, who: st.who, cyr: st.cyr,
 setName: set('name'), setAuthor: set('author'), setLink: set('link'), setLic: set('lic'), setWho: set('who'), setNote: set('note'), setCyr: () => this.setState({ cyr: !st.cyr }),
 eName: st.err && !st.name.trim(), eLink: st.err && !url, eWho: st.err && !st.who.trim(),
-issue: this.url || '#', send: (e) => { e.preventDefault(); if (!st.name.trim() || !url) { this.setState({ err: true }); return; } const body = [['Автор', st.author], ['Ссылка', st.link], ['Лицензия', st.lic], ['Кириллица', st.cyr ? 'есть' : 'нет'], ['Чей шрифт', st.mine ? 'мой' : 'чужой, советую'], ['Чем хорош', st.note]].filter((x) => x[1]).map((x) => x[0] + ': ' + x[1]).join('\n'); this.url = 'https://github.com/ehroz1/fonts.ehroz.pro/issues/new?title=' + encodeURIComponent('Шрифт: ' + st.name.trim()) + '&body=' + encodeURIComponent(body); window.open(this.url, '_blank', 'noopener'); this.setState({ done: true, err: false }); },
+send: (e) => { e.preventDefault(); if (!st.name.trim() || !url) { this.setState({ err: true }); return; } this.setState({ err: false }); this.submit(); },
+note: st.note, guest: !st.user, user: !!st.user, mail: st.user ? st.user.email : '', adm: st.adm, busy: st.busy ? 'disabled' : '', fail: st.fail,
+btn: st.busy ? 'Секунду' : st.user ? 'Отправить заявку' : 'Войти через Google и отправить',
+out: async () => { await DB.logout(); this.setState({ user: null, adm: false, my: [] }); },
+has: st.my.length > 0, my: st.my.map((m) => ({ ...m, at: new Date(m.created_at).toLocaleDateString('ru', { day: 'numeric', month: 'long' }), ...{ new: { st: 'На проверке', bg: '#FCF6B1', ink: '#000' }, added: { st: 'Взяли в каталог', bg: '#A9E5BB', ink: '#000' }, rejected: { st: 'Не берём', bg: '#2D1E2F', ink: '#fff' } }[m.status] })),
 again: () => this.setState({ name: '', author: '', link: '', note: '', done: false, err: false })
 };
 }

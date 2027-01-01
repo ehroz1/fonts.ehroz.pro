@@ -19,7 +19,7 @@
         else if (nm.startsWith('on') && m) v.e[nm.slice(2)] = get(s, m[1]);
         else if (nm === 'checked' && m) v.p.checked = !!get(s, m[1]);
         else if (nm === 'value' && m && /^(input|select|textarea)$/.test(tag)) v.p.value = get(s, m[1]);
-        else { const x = a.value.includes('{{') ? str(s, a.value) : a.value; if (x !== '' || !/^(href|target|rel)$/.test(nm)) v.a[nm] = x; }
+        else { const x = a.value.includes('{{') ? str(s, a.value) : a.value; if (x !== '' || !/^(href|target|rel|disabled)$/.test(nm)) v.a[nm] = x; }
       }
       if (v.h == null) build(c, s, v.c);
       out.push(v);
