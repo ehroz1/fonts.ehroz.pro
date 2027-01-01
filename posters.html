@@ -64,12 +64,15 @@ input::placeholder{color:#5F666B}input[type=range]{accent-color:#000}input[type=
 @media (prefers-reduced-motion:no-preference){.wgt,.lg span{--wamp:0;font-weight:calc(var(--w) + var(--wamp)*(var(--a) + (var(--b) - var(--a))*var(--wosc) - var(--w)))!important;transition:--wamp .5s ease-out;animation:wosc 1.2s ease-in-out calc((var(--w) - var(--a))/(var(--b) - var(--a))*-1.2s) infinite alternate paused}
 .lg span{--w:var(--lw,500);--a:var(--lw,500);--b:900}
 .lg:is(:hover,:focus-visible) span{--wamp:1;animation-play-state:running}}
+
+.tags a{max-width:100%;overflow:hidden;white-space:nowrap}@media (max-width:360px){.tags a{font-size:12px!important}}
 select,textarea{font:inherit}html{-webkit-text-size-adjust:100%}body{margin:0}
 @media (min-height:901px){.rl{max-height:none}}
 </style>
 </head>
 <body>
 <div id="o"></div>
+<noscript><p style="font:18px/1.5 sans-serif;padding:24px">Чтобы каталог заработал, включите JavaScript.</p></noscript>
 <template id="t"><div style="container-type: inline-size; font-family: 'f-medeo-sans', Arial, sans-serif; font-weight: 400; color: #000; background: #fff; font-size: 17px; line-height: 1.5; overflow: clip">
 <div class="shell">
 <header class="hd"><div class="rl">
@@ -88,7 +91,7 @@ select,textarea{font:inherit}html{-webkit-text-size-adjust:100%}body{margin:0}
 <p aria-live="polite" style="margin: 14px 0 0; font-size: 16px">{{ count }}</p>
 </section>
 <main style="padding: 0 clamp(18px, 2.2cqw, 40px) clamp(36px, 4cqw, 72px)"><div class="masonry">
-<sc-for list="{{ list }}" as="p"><figure class="pin" style="position: relative; margin: 0 0 16px; break-inside: avoid"><div inner-html="{{ p.html }}" style="position: relative; container-type: inline-size; aspect-ratio: {{ p.ratio }}; overflow: hidden; background: {{ p.bg }}"></div><a href="{{ p.href }}" aria-label="{{ p.aria }}" class="cover" style="position: absolute; inset: 0"></a><figcaption class="tags"><a href="{{ p.href }}" style="font-family: {{ p.face }}">{{ p.name }}</a></figcaption></figure></sc-for></div><p style="margin: 20px 0 0; font-size: 15px; color: #4F565B">Картинки нарисованы нейросетью, надписи набраны шрифтами из каталога.</p>
+<sc-for list="{{ list }}" as="p"><figure class="pin" style="position: relative; margin: 0 0 16px; break-inside: avoid"><div inner-html="{{ p.html }}" style="position: relative; container-type: inline-size; aspect-ratio: {{ p.ratio }}; overflow: hidden; background: {{ p.bg }}"></div><a href="{{ p.href }}" aria-label="{{ p.aria }}" class="cover" style="position: absolute; inset: 0"></a><figcaption class="tags"><a href="{{ p.href }}" style="font-family: {{ p.face }}">{{ p.name }}</a></figcaption></figure></sc-for></div>
 </main>
 <footer style="border-top: 1px solid #000; padding: 24px clamp(18px, 2.2cqw, 40px) 32px; display: flex; flex-wrap: wrap; gap: 8px 40px; font-size: 16px"><span style="font-weight: 600; margin-right: auto">fonts.ehroz.pro</span><a href="search.html" style="color: #000; text-decoration: none">Все шрифты</a><a href="posters.html" style="color: #000; text-decoration: none">Постеры</a><a href="voice.html" style="color: #000; text-decoration: none">Шрифт из голоса</a></footer>
 </div>
