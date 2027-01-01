@@ -99,6 +99,7 @@ select,textarea{font:inherit}html{-webkit-text-size-adjust:100%}body{margin:0}
 <a href="index.html" class="lg"><span><i aria-hidden="true"></i>fonts.ehroz.pro</span></a>
 <nav aria-label="Разделы" class="nv">
 <a href="search.html"><svg class="ic" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.5 20.500L12 3.500L20.500 20.500M7 14.500H17"></path><path fill="currentColor" stroke="none" d="M1.500 18.500h4v4h-4ZM10 1.500h4v4h-4ZM18.500 18.500h4v4h-4Z"></path></svg><span>Шрифты</span></a>
+<a href="dead.html"><svg class="ic" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5.500 20V10a6.500 6.500 0 0 1 13 0v10M1.500 20.500h21M12 8v7M9.500 10.500h5"></path><path fill="currentColor" stroke="none" d="M3.500 18.500h4v4h-4ZM16.500 18.500h4v4h-4Z"></path></svg><span>Отжившие</span></a>
 <a href="posters.html"><svg class="ic" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.500 2.500h15v19h-15Z"></path><path fill="currentColor" stroke="none" d="M8 6h8v3h-2.500v9h-3V9H8Z"></path></svg><span>Постеры</span></a>
 <a href="voice.html"><svg class="ic" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.500 10v4M7.250 6.500v11M12 2.500v19M16.750 7.500v9M21.500 10.500v3"></path></svg><span>Голос</span></a>
 <a href="suggest.html"><svg class="ic" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v16M4 12h16"></path><path fill="currentColor" stroke="none" d="M10 1h4v4h-4ZM10 19h4v4h-4ZM1 10h4v4h-4ZM19 10h4v4h-4Z"></path></svg><span>Предложить шрифт</span></a>
@@ -162,6 +163,7 @@ select,textarea{font:inherit}html{-webkit-text-size-adjust:100%}body{margin:0}
 </div>
 </div></template>
 <script src="app.js"></script>
+<script src="dead.js"></script>
 <script>
 class Component extends DCLogic {
 constructor(p) { super(p); this.track = null; this.setTrack = (el) => { this.track = el; }; this.state = { lang: 'ru', mock: '', hf: 25, hw: 430, view: 0, hov: -1, let1: 'ж', own1: '', loud: 72, pace: 30, vt: '', busy: false, sl: '', se: false, sd: false }; }
@@ -249,7 +251,7 @@ const lineD = (v) => 'M-40 ' + (-v * k).toFixed(1) + 'H4762', lineT = (v) => ((8
 const metrics = { capD: lineD(cap), capT: lineT(cap), capN: cap, xD: apart ? lineD(xh) : '', xT: lineT(xh), xN: xh, xV: apart ? 'visible' : 'hidden', descD: lineD(-desc), descT: lineT(-desc), descN: '−' + desc };
 const pickFont = (n, more) => this.setState((s) => ({ hf: n, hov: -1, hw: Math.max(ALL[n][6], Math.min(ALL[n][7], s.hw)), ...more }));
 const hRandom = () => {
-const pool = ALL.map((f, n) => n).filter((n) => n !== st.hf && ALL[n][16] && ALL[n][10]);
+const pool = ALL.map((f, n) => n).filter((n) => n !== st.hf && ALL[n][16] && ALL[n][10] && !isDead(ALL[n][11]));
 const n = pool[Math.floor(Math.random() * pool.length)], go = () => pickFont(n);
 try { document.fonts.load(ALL[n][7] + ' 100px ' + ALL[n][1], 'Щёголь').then(go, go); } catch (e) { go(); }
 };
@@ -265,11 +267,11 @@ nocyr: { label: 'Нет кириллицы', bg: '#fff', edge: '#000', ink: '#00
 };
 const squares = (f) => [SQ.free, vary(f) && SQ.vary, f[9].includes('text') && SQ.text, f[10] ? SQ.cyr : SQ.nocyr].filter(Boolean).map((q) => ({ ...q, cls: 'sq' }));
 const HV = [['#A9E5BB', '#000'], ['#F7B32B', '#000'], ['#E3170A', '#fff'], ['#FCF6B1', '#000'], ['#2D1E2F', '#fff']];
-const wall = ALL.filter((f) => (cyr ? f[10] : /[a-z]/i.test(lt) ? f[12].includes('en') : f[11] !== 'noto-sans-arabic')).map((f, n) => { const no = cyr && !f[10]; return { href: 'f/' + f[11] + '.html', hv: HV[n % 5][0], hi: HV[n % 5][1], name: f[0], sq: squares(f), ch: no ? '' : lt, face: f[1], w: f[2], anim: f[16] ? 'wgt' : '', a: f[6] || f[2], b: f[7] || f[2], fs: 'clamp(70px, ' + (f[5] / 6.6).toFixed(2) + 'cqw, ' + Math.round(f[5] * 2.6) + 'px)' }; });
+const wall = ALL.filter((f) => !isDead(f[11]) && (cyr ? f[10] : /[a-z]/i.test(lt) ? f[12].includes('en') : f[11] !== 'noto-sans-arabic')).map((f, n) => { const no = cyr && !f[10]; return { href: 'f/' + f[11] + '.html', hv: HV[n % 5][0], hi: HV[n % 5][1], name: f[0], sq: squares(f), ch: no ? '' : lt, face: f[1], w: f[2], anim: f[16] ? 'wgt' : '', a: f[6] || f[2], b: f[7] || f[2], fs: 'clamp(70px, ' + (f[5] / 6.6).toFixed(2) + 'cqw, ' + Math.round(f[5] * 2.6) + 'px)' }; });
 const vText = st.vt.trim() || 'Алло, ты где?';
 const wg = Math.round(100 + st.loud * 9), wd = Math.round(151 - st.pace * 1.26);
 const score = (f) => Math.abs((f[7] || f[2]) - wg) / 900 * (f[6] ? 0.4 : 1) + Math.abs({ thin: 25, norm: 90, wide: 140 }[f[8]] - wd) / 90;
-const like = [...ALL].sort((a, b) => score(a) - score(b)).slice(0, 3).map((f) => ({ name: f[0], face: f[1], w: f[6] ? Math.max(f[6], Math.min(f[7], wg)) : f[2], price: f[4] ? 'Платно' : 'Бесплатно' }));
+const like = ALL.filter((f) => !isDead(f[11])).sort((a, b) => score(a) - score(b)).slice(0, 3).map((f) => ({ name: f[0], face: f[1], w: f[6] ? Math.max(f[6], Math.min(f[7], wg)) : f[2], price: f[4] ? 'Платно' : 'Бесплатно' }));
 return {
 track: this.setTrack, shots, mock: st.mock, setMock: (e) => this.setState({ mock: e.target.value }), slidePrev: () => this.slide(-1), slideNext: () => this.slide(1), list,
 word, wall, letters: LS.map((c) => ({ name: c, on: !st.own1 && c === st.let1, bg: !st.own1 && c === st.let1 ? '#000' : 'transparent', ink: !st.own1 && c === st.let1 ? '#fff' : '#000', go: () => this.setState({ let1: c, own1: '' }) })), legend: Object.values(SQ),
