@@ -55,6 +55,8 @@ Supabase, общий проект с Atlas (`uqfsxipvbccporjtsfoi`). Табли�
 
 Вход только через Google. Адрес возврата должен быть в Supabase: Authentication → URL Configuration → Redirect URLs → `https://fonts.ehroz.pro/**`.
 
+Чтобы Google показывал `fonts.ehroz.pro`, а не адрес Supabase, вход идёт через `login.html` (переключатель `OWN` в `db.js`). Включать только когда `https://fonts.ehroz.pro/login.html` добавлен в Google Cloud, проект Atlas → Clients → Web client 1 → Authorized redirect URIs. Иначе вход сломается.
+
 Заявка гостя хранится в `localStorage` (`fonts:draft`, час) и уходит сама после входа.
 
 ## Дизайн
@@ -73,6 +75,7 @@ Supabase, общий проект с Atlas (`uqfsxipvbccporjtsfoi`). Табли�
 pip install playwright
 python3 tools/test.py     # все страницы на шести ширинах, ссылки, шрифты, поиск, голос
 python3 tools/dbtest.py   # заявка, вход и админка на поддельной базе
+python3 tools/logintest.py # вход через login.html на поддельном Google
 ```
 
 Нужен установленный Chrome. В `test.py` должно быть `0 bugs`, в `dbtest.py` ни одного `FAIL`. Поддельная база не проверяет права: их проверять в самой Supabase.

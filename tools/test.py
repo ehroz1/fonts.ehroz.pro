@@ -5,7 +5,7 @@ O=__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').p
 def R(c):
     c.route('https://uqfsxipvbccporjtsfoi.supabase.co/**',lambda r:r.fulfill(status=200,headers={'access-control-allow-origin':'*','access-control-allow-headers':'*','content-type':'application/json'},body='[]'));return c
 def bug(*a):B.append(a);print('BUG',*a,flush=True)
-pages=sorted(os.path.relpath(p,O) for p in glob.glob(O+'*.html')+glob.glob(O+'f/*.html'))+['admin/index.html']
+pages=sorted(os.path.relpath(p,O) for p in [x for x in glob.glob(O+'*.html') if 'login' not in x]+glob.glob(O+'f/*.html'))+['admin/index.html']
 # static
 for p in pages:
     s=open(O+p).read()
