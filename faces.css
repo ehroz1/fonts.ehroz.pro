@@ -1,0 +1,78 @@
+@font-face{font-family:'f-zvezda';src:url(fonts/zvezda-700i.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-non-bureau-extended';src:url(fonts/non-bureau-extended-900.woff2) format('woff2');font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-non-bureau-extended';src:url(fonts/non-bureau-extended-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-non-bureau-extended';src:url(fonts/non-bureau-extended-500.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'f-non-bureau-extended';src:url(fonts/non-bureau-extended-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-galgo';src:url(fonts/galgo-500.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'f-medeo-pixel';src:url(fonts/medeo-pixel-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-anticva';src:url(fonts/anticva-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-cakra';src:url(fonts/cakra-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-akt';src:url(fonts/akt.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-medeo-sans';src:url(fonts/medeo-sans.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-medeo-sans';src:url(fonts/medeo-sans-i.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-viaoda-libre';src:url(fonts/viaoda-libre-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-medeo-mono';src:url(fonts/medeo-mono.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-medeo-mono';src:url(fonts/medeo-mono-i.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-kreadon';src:url(fonts/kreadon-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-kreadon';src:url(fonts/kreadon-600.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'f-kreadon';src:url(fonts/kreadon-800.woff2) format('woff2');font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:'f-kreadon';src:url(fonts/kreadon-200.woff2) format('woff2');font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:'f-kreadon';src:url(fonts/kreadon-500.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'f-instrument-serif';src:url(fonts/instrument-serif-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-raleway';src:url(fonts/raleway.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-raleway';src:url(fonts/raleway-i.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-sixtyfour';src:url(fonts/sixtyfour-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-montserrat';src:url(fonts/montserrat.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-montserrat';src:url(fonts/montserrat-i.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-fin-serif-display';src:url(fonts/fin-serif-display-400i.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-commissioner';src:url(fonts/commissioner.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-linux-libertine';src:url(fonts/linux-libertine-700i.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'f-linux-libertine';src:url(fonts/linux-libertine-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-linux-libertine';src:url(fonts/linux-libertine-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'f-linux-libertine';src:url(fonts/linux-libertine-600i.woff2) format('woff2');font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:'f-linux-libertine';src:url(fonts/linux-libertine-600.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'f-linux-libertine';src:url(fonts/linux-libertine-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-manrope';src:url(fonts/manrope.woff2) format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:'f-rem';src:url(fonts/rem.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-rem';src:url(fonts/rem-i.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-golos-text';src:url(fonts/golos-text.woff2) format('woff2');font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-linux-biolinum';src:url(fonts/linux-biolinum-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-linux-biolinum';src:url(fonts/linux-biolinum-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'f-linux-biolinum';src:url(fonts/linux-biolinum-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-rubik';src:url(fonts/rubik.woff2) format('woff2');font-weight:300 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-rubik';src:url(fonts/rubik-i.woff2) format('woff2');font-weight:300 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-reem-kufi';src:url(fonts/reem-kufi.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-inter';src:url(fonts/inter.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-inter';src:url(fonts/inter-i.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-noto-serif';src:url(fonts/noto-serif.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-noto-serif';src:url(fonts/noto-serif-i.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-amiri';src:url(fonts/amiri-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-amiri';src:url(fonts/amiri-700i.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'f-amiri';src:url(fonts/amiri-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'f-amiri';src:url(fonts/amiri-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-open-sans';src:url(fonts/open-sans.woff2) format('woff2');font-weight:300 800;font-style:normal;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:'f-open-sans';src:url(fonts/open-sans-i.woff2) format('woff2');font-weight:300 800;font-style:italic;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:'f-caladea';src:url(fonts/caladea-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-caladea';src:url(fonts/caladea-700i.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'f-caladea';src:url(fonts/caladea-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'f-caladea';src:url(fonts/caladea-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-noto-sans';src:url(fonts/noto-sans.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'f-noto-sans';src:url(fonts/noto-sans-i.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'f-gentium-book';src:url(fonts/gentium-book-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-gentium-book';src:url(fonts/gentium-book-700i.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'f-gentium-book';src:url(fonts/gentium-book-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'f-gentium-book';src:url(fonts/gentium-book-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-liberation-mono';src:url(fonts/liberation-mono-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-liberation-mono';src:url(fonts/liberation-mono-700i.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'f-liberation-mono';src:url(fonts/liberation-mono-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'f-liberation-mono';src:url(fonts/liberation-mono-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-miriam-libre';src:url(fonts/miriam-libre-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-miriam-libre';src:url(fonts/miriam-libre-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-carlito';src:url(fonts/carlito-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-carlito';src:url(fonts/carlito-700i.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'f-carlito';src:url(fonts/carlito-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'f-carlito';src:url(fonts/carlito-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-david-libre';src:url(fonts/david-libre-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-david-libre';src:url(fonts/david-libre-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-scheherazade';src:url(fonts/scheherazade-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-scheherazade';src:url(fonts/scheherazade-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
