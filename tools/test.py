@@ -67,7 +67,7 @@ try:
     for i in range(9):g.click('button[aria-label="Вперёд"]');g.wait_for_timeout(40)
     g.fill('input[placeholder="Ваше название"]','Очень длинное название');g.wait_for_timeout(100);g.locator('section[aria-label="Шрифты в деле"]').screenshot(path='/tmp/t_car.png')
     # font
-    g.goto(U+'f/open-sans.html');g.wait_for_timeout(500);ph=g.locator('button[aria-label="Фото на фон"]');ph.click();g.click('button[aria-label="Другое фото"]');g.click('button[aria-label="Убрать фото с фона"]')
+    g.goto(U+'f/open-sans.html');g.wait_for_timeout(500);g.click('button[aria-label="Убрать фото с фона"]');ph=g.locator('button[aria-label="Фото на фон"]');ph.click();g.click('button[aria-label="Жёлтый"]');g.click('button[aria-label="Другое фото"]');g.click('button[aria-label="Убрать фото с фона"]')
     g.hover('section[aria-label="Знаки"] button:nth-child(5)');print('\n',g.inner_text('section[aria-label="Знаки"] [aria-live=polite]'));g.check('text=Залить')
     # back, anchors, posters, voice no mic
     g.goto(U+'posters.html');g.wait_for_timeout(300);g.locator('.cover').first.click();g.wait_for_timeout(300);g.go_back();g.wait_for_timeout(300)
