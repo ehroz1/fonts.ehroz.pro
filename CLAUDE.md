@@ -9,7 +9,7 @@
 | Что | Где |
 |---|---|
 | Главная, каталог, постеры, голос, заявка | `index.html`, `search.html`, `posters.html`, `voice.html`, `suggest.html` |
-| Страницы шрифтов, 56 штук | `f/<slug>.html`, данные в `const D` |
+| Страницы шрифтов, 58 штук | `f/<slug>.html`, данные в `const D` |
 | Админка | `admin/index.html` |
 | Рендер шаблонов | `app.js` |
 | Вход и база | `db.js` (обёртка), `supabase.js` (библиотека, не править) |

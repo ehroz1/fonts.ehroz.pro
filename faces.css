@@ -133,3 +133,18 @@
 @font-face{font-family:'f-noto-sans-lao';src:url(fonts/noto-sans-lao-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'f-noto-sans-lisu';src:url(fonts/noto-sans-lisu-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:'f-dejavu-math';src:url(fonts/dejavu-math-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-100.woff2) format('woff2');font-weight:100;font-style:normal;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-100i.woff2) format('woff2');font-weight:100;font-style:italic;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-200.woff2) format('woff2');font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-200i.woff2) format('woff2');font-weight:200;font-style:italic;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-300.woff2) format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-300i.woff2) format('woff2');font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-500.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-500i.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-600.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-600i.woff2) format('woff2');font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'f-ibm-plex-mono';src:url(fonts/ibm-plex-mono-700i.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'f-space-grotesk';src:url(fonts/space-grotesk.woff2) format('woff2');font-weight:300 700;font-style:normal;font-display:swap}
